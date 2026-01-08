@@ -1,0 +1,11 @@
+{
+  "name": "chii-merch-site",
+  "version": "1.0.0",
+  "description": "Thumbnail generator and simple site assets for ChiiMerch",
+  "scripts": {
+    "generate-thumbs": "node scripts/generate-thumbs.js"
+  },
+  "dependencies": {
+    "sharp": "^0.32.0"
+  }
+}

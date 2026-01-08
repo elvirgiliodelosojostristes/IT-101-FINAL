@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChiiMerch!!</title>
+
+  <!-- CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <img class="site-logo" src="characters/1 (1).png" alt="FlashShop logo">
+      <h1>KawaiiShop</h1>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Deals</a>
+      <a href="#">Contact</a>
+      <span id="cart-badge"><img class="cart-icon" src="characters/1 (2).png" alt="cart"> <span class="badge-count">0</span></span>
+    </nav>
+  </header>
+
+  <section class="hero-carousel">
+    <div class="carousel" id="heroCarousel">
+      <div class="slide active"><img loading="lazy" src="background/681daf7bd36feecd41effff5_chiikawa_banner_copyright.webp" alt="CHIIMerch banner 1"></div>
+      <div class="slide"><img loading="lazy" src="background/2b4305e72e3a4688923287a7cf09501e.jpg" alt="CHIIMerch banner 2"></div>
+      <div class="slide"><img loading="lazy" src="background/359f6d55a7a614500534cd4036451f84.jpg" alt="CHIIMerch banner 3"></div>
+      <div class="slide"><img loading="lazy" src="background/GjpxT7UaIAIh1_K.jpg" alt="CHIIMerch banner 4"></div>
+      <button class="carousel-control prev" aria-label="Previous">‹</button>
+      <button class="carousel-control next" aria-label="Next">›</button>
+      <div class="carousel-indicators" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-overlay">
+      <div class="panel">
+        <h2>ChiiMerch!!</h2>
+        <p>Nagano Characters fan merchandise available here!</p>
+        <div class="cta-row">
+          <button id="shop-now">Shop Now</button>
+        </div>
+        <div class="subtle">Free shipping over ₱2,000 • New drops weekly</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products">
+    <h3>Featured Products</h3>
+
+    <div class="product-grid">
+      <div class="product-card" data-id="p1" data-price="599">
+        <span class="badge">NEW</span>
+        <img loading="lazy" src="Items/4571609383505_1.webp" alt="Chiikawa Plush">
+        <h4>Shisa Hawaiian Plush</h4>
+        <p class="desc">Soft collectible plush.</p>
+        <div class="price">₱599</div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-id="p2" data-price="299">
+        <img loading="lazy" src="assets/medium/4582662982826.webp" srcset="assets/thumb/4582662982826.webp 300w, assets/medium/4582662982826.webp 800w, assets/large/4582662982826.webp 1400w" sizes="(max-width:720px) 100vw, 33vw" alt="Cute Keychain">
+        <h4>Chiikawa Sea Tote Bag</h4>
+        <p class="desc">Lightweight tote bag</p>
+        <div class="price">₱299</div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-id="p3" data-price="399">
+        <img loading="lazy" src="assets/medium/61mq8nRueHL._AC_UY1000_.webp" srcset="assets/thumb/61mq8nRueHL._AC_UY1000_.webp 300w, assets/medium/61mq8nRueHL._AC_UY1000_.webp 800w, assets/large/61mq8nRueHL._AC_UY1000_.webp 1400w" sizes="(max-width:720px) 100vw, 33vw" alt="Pastel Mug">
+        <h4>Chiikawa Black T-Shirt</h4>
+        <p class="desc">Comfortable cotton tee.</p>
+        <div class="price">₱399</div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-id="p4" data-price="899">
+        <span class="badge">SALE</span>
+        <img loading="lazy" src="assets/medium/chiikawa1.webp" srcset="assets/thumb/chiikawa1.webp 300w, assets/medium/chiikawa1.webp 800w, assets/large/chiikawa1.webp 1400w" sizes="(max-width:720px) 100vw, 33vw" alt="Chiikawa Set">
+        <h4>Chiikawa Plush Set</h4>
+        <p class="desc">3-set plushies.</p>
+        <div class="price">₱899</div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-id="p5" data-price="1299">
+        <img loading="lazy" src="assets/medium/IMG_6926_16158df0-aa1d-4cda-a95a-a14db3950c2d.webp" srcset="assets/thumb/IMG_6926_16158df0-aa1d-4cda-a95a-a14db3950c2d.webp 300w, assets/medium/IMG_6926_16158df0-aa1d-4cda-a95a-a14db3950c2d.webp 800w, assets/large/IMG_6926_16158df0-aa1d-4cda-a95a-a14db3950c2d.webp 1400w" sizes="(max-width:720px) 100vw, 33vw" alt="Designer Bag">
+        <h4>Chiikawa Pink Onesie Plushie</h4>
+        <p class="desc">Limited-edition plush.</p>
+        <div class="price">₱1,299</div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+
+
+      <div class="product-card" data-id="p7" data-price="449">
+        <span class="badge">NEW</span>
+        <img loading="lazy" src="assets/medium/截屏2025-05-29+上午3.30.29.webp" srcset="assets/thumb/截屏2025-05-29+上午3.30.29.webp 300w, assets/medium/截屏2025-05-29+上午3.30.29.webp 800w, assets/large/截屏2025-05-29+上午3.30.29.webp 1400w" sizes="(max-width:720px) 100vw, 33vw" alt="Character Collection">
+        <h4>Magical Rakko Plushie Keychain</h4>
+        <p class="desc">Limited-edition Magical keychain plush</p>
+        <div class="price">₱449</div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cart-overlay" class="cart-overlay hidden">
+    <div class="cart-modal">
+      <header class="cart-header">
+        <h4>Your Cart</h4>
+        <button id="close-cart" class="close-btn">✕</button>
+      </header>
+      <div id="cart-list" class="cart-list">Your cart is empty.</div>
+      <div class="cart-footer">
+        <div class="cart-total">Total: ₱<span id="cart-total">0</span></div>
+        <div class="cart-actions">
+          <button id="clear-cart" class="remove-btn">Clear</button>
+          <button id="checkout" class="checkout-btn">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Nagano
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
